@@ -63,3 +63,6 @@ in-progress moment for screenshots and playtests.
 ## License
 
 MIT — see `LICENSE`. All art, names, and sounds are original to this project.
+
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/lyraspectra65-afk/the-borrowed-afternoon-spot-the-difference/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/lyraspectra65-afk/the-borrowed-afternoon-spot-the-difference/reward.svg)
