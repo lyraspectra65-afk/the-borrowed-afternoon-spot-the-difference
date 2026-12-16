@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Borrowed Afternoon — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
+      <div>
+        <h1>The Borrowed Afternoon</h1>
+        <p id="scene-line">A spot-the-difference story in seven rooms</p>
+      </div>
+    </div>
+    <div class="meters" aria-live="polite">
+      <div class="meter"><label>Found</label><strong id="found-count">0 / 5</strong></div>
+      <div class="meter remain"><label>Still hiding</label><strong id="remain-count">5</strong></div>
+      <div class="meter"><label>Score</label><strong id="score">0</strong></div>
+      <div class="meter"><label>Combo</label><strong id="combo">×1</strong></div>
+      <div class="meter time"><label>Time</label><strong id="clock">1:30</strong></div>
+    </div>
+    <div class="actions">
+      <button id="hint-btn" type="button">Hint <span id="hints-left">3</span></button>
+      <button id="pause-btn" type="button">Pause</button>
+      <button id="sound-btn" type="button" aria-pressed="false">Sound on</button>
+    </div>
+  </header>
+
+  <div id="timer-track" aria-hidden="true"><div id="timer-fill"></div></div>
+  <p id="message" role="status">Two pictures, one quiet afternoon. Something in the right-hand picture has been borrowed, moved, or repainted.</p>
+
+  <section id="stage" aria-label="Two pictures to compare">
+    <figure class="panel">
+      <figcaption><span class="tag original">Original</span><span id="caption-a">Picture A</span></figcaption>
+      <canvas id="canvas-a" width="560" height="420" tabindex="0" aria-label="Original picture. Use arrow keys and Enter to mark a difference."></canvas>
+    </figure>
+    <div id="versus" aria-hidden="true">≠</div>
+    <figure class="panel">
+      <figcaption><span class="tag changed">Changed</span><span id="caption-b">Picture B</span></figcaption>
+      <canvas id="canvas-b" width="560" height="420" tabindex="0" aria-label="Changed picture. Use arrow keys and Enter to mark a difference."></canvas>
+    </figure>
+  </section>
+
+  <footer id="foot">
+    <div id="progress-dots" aria-label="Scene progress"></div>
+    <p>Click either picture where they disagree · Wrong clicks cost 4 seconds · <kbd>H</kbd> hint · <kbd>P</kbd> pause · <kbd>M</kbd> mute · Arrow keys + <kbd>Enter</kbd> work too</p>
+  </footer>
+
+  <div id="overlay" class="show">
+    <div class="card">
+      <p class="eyebrow" id="card-eyebrow">Seven rooms · 56 differences · one borrowed afternoon</p>
+      <h2 id="card-title">Spot what changed</h2>
+      <p id="card-body">Every room is drawn twice. In the second drawing, a few things have quietly changed — a colour, a size, a missing cat. Find them all before the light runs out. Later rooms hide more, and hide it better.</p>
+      <ul id="card-list">
+        <li><strong>Click either picture</strong> — a gold ring stamps both sides.</li>
+        <li><strong>Chain finds</strong> to raise your combo up to ×8.</li>
+        <li><strong>Hints</strong> breathe a ring around one hiding place.</li>
+      </ul>
+      <button id="card-btn" type="button">Begin in the bakery</button>
+      <p id="card-note">Keyboard and mouse · plays fully offline · no two rooms alike</p>
+    </div>
+  </div>
+</main>
+<script src="js/levels.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
