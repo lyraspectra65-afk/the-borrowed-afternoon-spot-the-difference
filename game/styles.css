@@ -42,8 +42,9 @@ h1 { margin: 0; font-size: 27px; letter-spacing: .2px; line-height: 1.05; }
 }
 .meter label { display: block; font: 700 10px/1.2 Verdana, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #8a6f47; }
 .meter strong { font-size: 21px; line-height: 1.15; }
-.meter.remain { background: var(--teal); border-color: var(--teal); color: #fff; }
-.meter.remain label { color: #bfe0d8; }
+.meter.remain { background: #0d4f4a; border: 2px solid #08332f; color: #fff; box-shadow: inset 0 0 0 2px rgba(255,255,255,.18); }
+.meter.remain label { color: #d7f2ea; }
+.meter.remain strong { font-size: 24px; text-shadow: 0 1px 0 rgba(0,0,0,.35); }
 .meter.time.low strong { color: var(--accent); animation: pulse 1s infinite; }
 @keyframes pulse { 50% { opacity: .45; } }
 .actions { display: flex; gap: 8px; }
@@ -63,7 +64,7 @@ button:focus-visible, canvas:focus-visible { outline: 3px solid var(--accent); o
 #timer-track { height: 9px; margin: 10px 2px 0; background: rgba(90, 64, 32, .18); border-radius: 99px; overflow: hidden; }
 #timer-fill { height: 100%; width: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--teal), #3d9a7d, var(--gold)); transition: width .25s linear; }
 #timer-fill.low { background: linear-gradient(90deg, var(--accent), #e07b39); }
-#message { margin: 8px 4px 10px; font-style: italic; font-size: 16px; color: #57432a; min-height: 21px; }
+#message { margin: 8px 4px 10px; font-style: italic; font-size: 17px; font-weight: 600; color: #3d2c17; min-height: 22px; }
 #message b { color: var(--accent); font-style: normal; }
 #stage { display: grid; grid-template-columns: 1fr 34px 1fr; gap: 8px; align-items: center; }
 .panel {
